@@ -207,6 +207,7 @@ items:
     category: alumni
   - name: 박상현
     degree: B.S.
+    company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/tse-logo.png
     order: 10
     major_en: Electrical Engineering
     current_position: TSE
