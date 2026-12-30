@@ -116,17 +116,4 @@ layout: default
   </div>
 </section>
 
-<section class="home-join" aria-labelledby="join-heading">
-  <div class="container home-join-inner">
-    <div>
-      <h2 id="join-heading" class="home-join-title">함께 연구할 학생을 찾습니다</h2>
-      <p class="home-join-text">{{ site.data.about.cta.text }}</p>
-    </div>
-    <div class="home-join-actions">
-      {% if site.data.site.apply_form_url %}
-      <a href="{{ site.data.site.apply_form_url }}" class="btn btn-primary btn-large" target="_blank" rel="noopener">지원서 작성하기 {% include icon.html name="arrow-right" size="small" %}</a>
-      {% endif %}
-      <a href="{{ site.baseurl }}/contact/" class="btn btn-outline btn-large">연락처 보기</a>
-    </div>
-  </div>
-</section>
+{% include join-band.html %}

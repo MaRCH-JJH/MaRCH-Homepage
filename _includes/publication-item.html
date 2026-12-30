@@ -42,7 +42,8 @@
     </a>
     {% endif %}
     
-    {% if include.pub.url and include.pub.url != include.pub.doi %}
+    {% assign doi_url = "https://doi.org/" | append: include.pub.doi %}
+    {% if include.pub.url and include.pub.url != "" and include.pub.url != include.pub.doi and include.pub.url != doi_url %}
     <a href="{{ include.pub.url }}" class="publication-link" target="_blank" rel="noopener noreferrer" aria-label="논문 원문 보기">
       원문 보기
       {% include icon.html name="external-link" size="small" %}

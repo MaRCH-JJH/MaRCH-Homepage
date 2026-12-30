@@ -7,7 +7,7 @@ lang: "ko_KR"
 
 <div class="contact-grid">
   <div class="contact-info">
-    <h3>연락처</h3>
+    <h2 class="inner-heading">연락처</h2>
 
     {% if site.data.site.apply_form_url %}
     <div class="contact-item">
@@ -77,15 +77,11 @@ lang: "ko_KR"
   </div>
 </div>
 
-<section class="section" style="padding-top: 40px;">
-  <div class="container">
-    <h3 style="margin-bottom: var(--space-content); text-align: center;">대중교통 이용 안내</h3>
-    <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-      <p style="color: var(--color-secondary); line-height: var(--type-body-line-height);">
-        <strong>KTX:</strong> 강릉역 하차 → 택시 약 10분 (강원대학교 강릉캠퍼스)<br>
-        <strong>시내버스:</strong> 200, 201, 202번 승차 → 강원대학교 정문 하차<br>
-        <strong>자가용:</strong> 영동고속도로 강릉IC → 강릉시내 방향 → 강원대학교 강릉캠퍼스
-      </p>
-    </div>
-  </div>
+<section class="contact-transit" aria-labelledby="transit-heading">
+  <h2 id="transit-heading" class="inner-heading">오시는 길</h2>
+  <dl class="contact-transit-list">
+    <div><dt>KTX</dt><dd>강릉역 하차 → 택시 약 10분 (강원대학교 강릉캠퍼스)</dd></div>
+    <div><dt>시내버스</dt><dd>200, 201, 202번 승차 → 강원대학교 정문 하차</dd></div>
+    <div><dt>자가용</dt><dd>영동고속도로 강릉IC → 강릉시내 방향 → 강원대학교 강릉캠퍼스</dd></div>
+  </dl>
 </section>

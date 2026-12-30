@@ -16,9 +16,26 @@ layout: default
     {{ content }}
 
     {% if page.collection == 'research' %}
-    <div class="research-grid">
+    <div class="research-rows">
       {% for item in site.data.research.items %}
-      {% include research-card.html item=item %}
+      <section class="research-row" id="{{ item.id }}" aria-labelledby="{{ item.id }}-title">
+        {% if item.image %}
+        <div class="research-row-media">
+          <img src="{% include image-url.html path=item.image %}" alt="{{ item.title }} 연구 사진" loading="lazy" width="800" height="500">
+        </div>
+        {% endif %}
+        <div class="research-row-body">
+          {% if item.featured %}<p class="research-row-flag">핵심 연구 분야</p>{% endif %}
+          <h2 class="research-row-title" id="{{ item.id }}-title">{{ item.title }}</h2>
+          <p class="research-row-subtitle">{{ item.subtitle }}</p>
+          <p class="research-row-text">{{ item.description | replace: "\n", " " }}</p>
+          {% if item.keywords.size > 0 %}
+          <ul class="home-tags" aria-label="키워드">
+            {% for keyword in item.keywords %}<li>{{ keyword }}</li>{% endfor %}
+          </ul>
+          {% endif %}
+        </div>
+      </section>
       {% endfor %}
     </div>
     {% elsif page.collection == 'awards' %}

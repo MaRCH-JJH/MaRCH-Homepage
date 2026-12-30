@@ -13,12 +13,11 @@ lang: "ko_KR"
           <img src="{% include image-url.html path=site.data.professor.photo %}" alt="{{ site.data.professor.name }} 교수" class="member-image" loading="lazy" width="300" height="400">
         </div>
         <div class="about-intro-text">
-          <p class="professor-eyebrow">{{ site.data.professor.eyebrow }}</p>
           <h1 class="professor-name">{{ site.data.professor.name }}</h1>
           <p class="professor-role">{{ site.data.professor.role }}</p>
           <p class="professor-affiliation">{{ site.data.professor.affiliation }}</p>
 
-          <p class="professor-interests-label">Research Interests</p>
+          <h2 class="professor-interests-label">연구 관심분야</h2>
           <ul class="professor-interests-list" aria-label="연구 관심분야">
             {% for interest in site.data.professor.interests %}
             <li class="professor-interest-item">
@@ -27,6 +26,11 @@ lang: "ko_KR"
             </li>
             {% endfor %}
           </ul>
+
+          <dl class="professor-contact-list">
+            <div><dt>이메일</dt><dd><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></dd></div>
+            <div><dt>연구실</dt><dd>{{ site.data.professor.office }}</dd></div>
+          </dl>
 
           <nav class="professor-section-links" aria-label="교수 상세 정보 바로가기">
             <a href="#education">학력</a>
@@ -97,34 +101,6 @@ lang: "ko_KR"
         </ol>
       </div>
 
-    </div>
-  </div>
-</section>
-
-<section class="section professor-contact-section">
-  <div class="container">
-    <header class="section-header">
-      <h2 class="section-title">Contact</h2>
-    </header>
-    <div class="professor-contact">
-      <div class="contact-item">
-        <div class="contact-icon">
-          {% include icon.html name="mail" size="large" %}
-        </div>
-        <div class="contact-details">
-          <h4>이메일</h4>
-          <p><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></p>
-        </div>
-      </div>
-      <div class="contact-item">
-        <div class="contact-icon">
-          {% include icon.html name="location" size="large" %}
-        </div>
-        <div class="contact-details">
-          <h4>연구실</h4>
-          <p>{{ site.data.professor.office }}</p>
-        </div>
-      </div>
     </div>
   </div>
 </section>
