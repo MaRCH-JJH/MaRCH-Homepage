@@ -206,10 +206,11 @@ items:
     name_en: Hyeonjung Kim
     category: alumni
   - name: 박상현
+    degree: B.S.
     order: 10
     major_en: Electrical Engineering
     current_position: TSE
-    current_role: PCB Design
+    current_role: Load Board Design
     role_en: Alumni
     role: 졸업생
     major: 전자공학
@@ -218,6 +219,7 @@ items:
     name_en: Sanghyun Park
     category: alumni
   - name: 우제욱
+    degree: M.S.
     company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/keti-logo.png
     order: 11
     major_en: Electrical Engineering
