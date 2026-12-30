@@ -3273,6 +3273,8 @@ h3 { font-size: var(--type-tile-heading-size); line-height: var(--type-tile-head
   .hero.hero--home { min-height: auto; padding: calc(var(--header-height) + 64px) 0 28px; }
   .hero--home .hero-subtitle { font-size: 16px; margin-bottom: 28px; }
   .hero-meta { margin-top: 44px; font-size: 13px; }
+  .hero-meta span:first-child { flex-basis: 100%; }
+  .hero-meta span:nth-child(2)::before { content: none; }
   .home-pub { grid-template-columns: 1fr; gap: 4px; }
   .home-people { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .home-newsroom { grid-template-columns: 1fr; gap: 12px; }
