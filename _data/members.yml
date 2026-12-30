@@ -19,7 +19,7 @@ items:
     role: 교수
     major: 전자·반도체공학부
     id: jooyoung
-    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/professor.jpg
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/jooyoung-jeon.jpg
     orcid: ""
     office: 공학1호관(N11) 404호
     email: jyjeon@kangwon.ac.kr
@@ -53,7 +53,7 @@ items:
     role: 박사과정
     major: 전자공학
     id: jinho
-    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kakaotalk_20260823_121646380_03.jpg
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/jinho-jeong.jpg
     orcid: ""
     office: MaRCH Lab
     email: wlsgh8403@kangwon.ac.kr
@@ -108,7 +108,7 @@ items:
     role: 석사과정
     major: 전자공학
     id: gyeongMin
-    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kakaotalk_20260823_180815479.jpg
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/gyeongmin-lee.jpg
     office: MaRCH Lab
     email: swastika4662@gmail.com
     name_en: GyeongMin Lee
@@ -188,7 +188,7 @@ items:
     role: 졸업생
     major: 전자공학
     id: eunsung
-    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/eunsung-choi.jpg
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/eunsung-choi-v2.jpg
     name_en: Eunsung Choi
     category: alumni
   - name: 김현중
@@ -216,7 +216,7 @@ items:
     role: 졸업생
     major: 전자공학
     id: sanghyun
-    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/sanghyun-park.jpg
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/sanghyun-park-v2.jpg
     name_en: Sanghyun Park
     category: alumni
   - name: 우제욱
