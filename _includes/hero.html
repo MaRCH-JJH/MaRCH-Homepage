@@ -1,6 +1,19 @@
-<section class="hero" aria-labelledby="hero-title" style="{% if page.hero_background %}background-image: url('{% include image-url.html path=page.hero_background %}');{% elsif site.data.site.hero.background_image %}background-image: url('{% include image-url.html path=site.data.site.hero.background_image %}');{% endif %}">
+{%- comment -%}
+  Home hero. Lab stats are counted from the data files, so they stay current
+  without anyone editing numbers by hand.
+{%- endcomment -%}
+{%- assign member_count = 0 -%}
+{%- for m in site.data.members.items -%}{%- if m.category != "alumni" -%}{%- assign member_count = member_count | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign journal_count = 0 -%}{%- assign conf_count = 0 -%}
+{%- for y in site.data.publications.years -%}{%- for p in y.items -%}
+  {%- if p.type == "Journal" -%}{%- assign journal_count = journal_count | plus: 1 -%}{%- elsif p.type == "Conference" -%}{%- assign conf_count = conf_count | plus: 1 -%}{%- endif -%}
+{%- endfor -%}{%- endfor -%}
+{%- assign award_count = 0 -%}
+{%- for y in site.data.awards.years -%}{%- assign award_count = award_count | plus: y.items.size -%}{%- endfor -%}
+<section class="hero hero--home" aria-labelledby="hero-title" style="{% if page.hero_background %}background-image: url('{% include image-url.html path=page.hero_background %}');{% elsif site.data.site.hero.background_image %}background-image: url('{% include image-url.html path=site.data.site.hero.background_image %}');{% endif %}">
   <div class="container">
     <div class="hero-content">
+      <p class="hero-eyebrow">{{ site.data.site.name_en }} · 강원대학교</p>
       <h1 id="hero-title" class="hero-title">{{ page.hero_title | default: site.data.site.hero.title }}</h1>
       <p class="hero-subtitle">{{ page.hero_subtitle | default: site.data.site.hero.subtitle }}</p>
       <div class="hero-actions">
@@ -14,21 +27,12 @@
         </a>
       </div>
     </div>
-    
-    {% assign hero_stats = page.hero_stats | default: site.data.site.hero.stats %}
-    {% if hero_stats.size > 0 %}
-    <div class="hero-stats" role="list" aria-label="연구실 통계">
-      {% for stat in hero_stats %}
-      <div class="stat-item" role="listitem">
-        <span class="stat-value" aria-label="{{ stat.label }}">{{ stat.value }}</span>
-        <span class="stat-label">{{ stat.label }}</span>
-      </div>
-      {% endfor %}
-    </div>
-    {% endif %}
-  </div>
-  
-  <div class="hero-scroll-indicator" aria-hidden="true">
-    {% include icon.html name="chevron-down" size="large" %}
+
+    <ul class="hero-facts" aria-label="연구실 현황">
+      <li><span class="hero-fact-value">{{ member_count }}</span><span class="hero-fact-label">구성원</span></li>
+      <li><span class="hero-fact-value">{{ journal_count }}</span><span class="hero-fact-label">학술지 논문</span></li>
+      <li><span class="hero-fact-value">{{ conf_count }}</span><span class="hero-fact-label">학술대회 발표</span></li>
+      <li><span class="hero-fact-value">{{ award_count }}</span><span class="hero-fact-label">수상</span></li>
+    </ul>
   </div>
 </section>

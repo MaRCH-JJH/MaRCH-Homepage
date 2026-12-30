@@ -413,8 +413,8 @@
     );
 
     const observerOptions = {
-      rootMargin: '0px 0px -50px 0px',
-      threshold: 0.1
+      rootMargin: '0px 0px 80px 0px',
+      threshold: 0
     };
 
     const observer = new IntersectionObserver((entries) => {
@@ -427,10 +427,14 @@
       });
     }, observerOptions);
 
+    // Only animate what starts below the fold; anything already on screen
+    // stays visible, so the page never looks empty while it loads.
+    const fold = window.innerHeight;
     animatedElements.forEach(el => {
+      if (el.getBoundingClientRect().top < fold) return;
       el.style.opacity = '0';
-      el.style.transform = 'translateY(20px)';
-      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      el.style.transform = 'translateY(16px)';
+      el.style.transition = 'opacity 0.35s ease, transform 0.35s ease';
       observer.observe(el);
     });
   }

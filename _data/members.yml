@@ -135,10 +135,10 @@ items:
     name: 권병준
     degree: B.S.
     order: 5
-    major_en: Department of Electronic and Semiconductor Engineering
+    major_en: Electrical Engineering
     role_en: M.S. Candidate
     role: 석사과정
-    major: 전자반도체공학부
+    major: 전자공학
     id: byeongjun
     image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kakaotalk_20260823_171844691.jpg
     office: MaRCH Lab
@@ -179,7 +179,7 @@ items:
     category: undergrad
   - name: 최은성
     degree: M.S.
-    company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/default.png
+    company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/mmii-logo.png
     order: 8
     major_en: Electrical Engineering
     current_position: MMII Laboratory

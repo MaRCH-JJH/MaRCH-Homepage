@@ -1,6 +1,34 @@
 years:
   - year: 2026
     items:
+      - abstract: This paper presents a lumped-element-based Doherty power
+          amplifier that operates in the 2.4-2.6 GHz band. A lumped-element
+          Wilkinson power divider with dual-path phase shifters compensates for
+          the phase difference caused by the auxiliary output offset line,
+          whereas low-order inverters are used at the output. The proposed
+          structure reduces the phase variation and mitigates the circuit-area
+          issue caused by the transmission line. The measurements showed a
+          saturated output power of 30.8-31.2 dBm, a maximum collector
+          efficiency of 34-40 %, and a collector efficiency of 26-30 % at a
+          6 dB output back-off.
+        authors: 조훈희 / Hunhee Cho, 문정호 / Jung-Ho Moon, 전주영
+        keywords:
+          - Doherty Power Amplifier
+          - Load Modulation
+          - Lumped Element Network
+          - Wilkinson Power Divider
+          - Phase Shifter
+        title_ko: 집중소자 기반 입·출력 구조를 적용한 2.4～2.6 GHz 도허티 전력증폭기
+        featured: false
+        journal: 한국전자파학회논문지 / The Journal of Korean Institute of Electromagnetic Engineering and Science (2026년 12월호 게재 예정)
+        title: 2.4～2.6 GHz Doherty Power Amplifier Using Lumped-Element-Based Input
+          and Output Networks
+        issue: "12"
+        volume: "37"
+        type: Journal
+        id: hunhee-2026-kjkiees
+        year: 2026
+        category: Power Amplifier
       - abstract: This study presents a measurement-based comparison of three
           interstage matching topologies (an on-chip differential transformer,
           an off-chip lumped-element matching network, and an on-chip

@@ -5,11 +5,12 @@ layout: default
 
 <section class="section highlights-section" aria-labelledby="highlights-heading">
   <div class="container">
-    <header class="section-header">
+    <header class="section-header section-header--left">
+      <p class="section-eyebrow">Research</p>
       <h2 id="highlights-heading" class="section-title">주요 연구 분야</h2>
-      <p class="section-subtitle">{{ site.data.site.tagline }}</p>
+      <p class="section-subtitle">{{ site.data.site.description }}</p>
     </header>
-    
+
     <div class="highlights-grid">
       {% for highlight in site.data.site.highlights %}
       <article class="highlight-card">
@@ -28,35 +29,105 @@ layout: default
   </div>
 </section>
 
+<section class="section home-pubs-section" aria-labelledby="pubs-heading">
+  <div class="container">
+    <header class="section-header section-header--split">
+      <div>
+        <p class="section-eyebrow">Publications</p>
+        <h2 id="pubs-heading" class="section-title">최근 논문</h2>
+      </div>
+      <a href="{{ site.baseurl }}/publications/" class="section-view-all">전체 보기 {% include icon.html name="arrow-right" size="small" %}</a>
+    </header>
+
+    <ol class="home-pubs">
+      {%- assign shown = 0 -%}
+      {%- for y in site.data.publications.years -%}
+        {%- for p in y.items -%}
+          {%- if shown < 4 -%}
+          {%- assign shown = shown | plus: 1 -%}
+          <li class="home-pub">
+            <span class="home-pub-year">{{ y.year }}</span>
+            <div class="home-pub-body">
+              <span class="home-pub-type">{{ p.type }}</span>
+              <h3 class="home-pub-title">
+                {%- if p.url and p.url != "" -%}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{%- else -%}{{ p.title }}{%- endif -%}
+              </h3>
+              <p class="home-pub-meta">{{ p.authors }} · {{ p.journal | default: p.conference_full | default: p.conference }}{% if p.volume and p.volume != "" %}, {{ p.volume }}({{ p.issue }}){% endif %}{% if p.pages and p.pages != "" %}, {{ p.pages }}{% endif %}</p>
+            </div>
+          </li>
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endfor -%}
+    </ol>
+  </div>
+</section>
+
 <section class="section news-section" aria-labelledby="news-heading">
   <div class="container">
-    <header class="section-header">
-      <h2 id="news-heading" class="section-title">최신 소식</h2>
+    <header class="section-header section-header--split">
+      <div>
+        <p class="section-eyebrow">News</p>
+        <h2 id="news-heading" class="section-title">최신 소식</h2>
+      </div>
       <a href="{{ site.baseurl }}/news/" class="section-view-all">전체 보기 {% include icon.html name="arrow-right" size="small" %}</a>
     </header>
-    
+
     <div class="news-grid">
       {% assign pinned_posts = site.posts | where: "pinned", true | sort: "order" %}
       {% assign other_posts = site.posts | where_exp: "post", "post.pinned != true" %}
-      {% assign news_items = pinned_posts | concat: other_posts | limit: 3 %}
-      {% for post in news_items %}
+      {% assign news_items = pinned_posts | concat: other_posts %}
+      {% for post in news_items limit: 3 %}
       {% include news-card.html post=post %}
       {% endfor %}
     </div>
   </div>
 </section>
 
-{% if site.data.site.hero.stats.size > 0 %}
-<section class="section stats-section" aria-labelledby="stats-heading">
+<section class="section home-people-section" aria-labelledby="people-heading">
   <div class="container">
-    <div class="stats-grid" role="list" aria-label="연구실 통계">
-      {% for stat in site.data.site.hero.stats %}
-      <div class="stat-item" role="listitem">
-        <span class="stat-value" aria-label="{{ stat.label }}">{{ stat.value }}</span>
-        <span class="stat-label">{{ stat.label }}</span>
+    <header class="section-header section-header--split">
+      <div>
+        <p class="section-eyebrow">People</p>
+        <h2 id="people-heading" class="section-title">구성원</h2>
       </div>
-      {% endfor %}
-    </div>
+      <a href="{{ site.baseurl }}/members/" class="section-view-all">멤버 보기 {% include icon.html name="arrow-right" size="small" %}</a>
+    </header>
+
+    <ul class="home-people">
+      {% assign sorted_members = site.data.members.items | sort: "order" %}
+      {% for m in sorted_members %}{% if m.category != "alumni" %}
+      <li class="home-person">
+        <a href="{{ site.baseurl }}/members/">
+          {% if m.image.size > 0 %}
+          <img src="{% include image-url.html path=m.image %}" alt="" class="home-person-photo" loading="lazy" width="120" height="120">
+          {% else %}
+          <span class="home-person-photo home-person-photo--empty" aria-hidden="true">{% include icon.html name="user" size="large" %}</span>
+          {% endif %}
+          <span class="home-person-name">{{ m.name }}</span>
+          <span class="home-person-role">{{ m.role }}</span>
+        </a>
+      </li>
+      {% endif %}{% endfor %}
+    </ul>
   </div>
 </section>
-{% endif %}
+
+{% assign latest_issue = site.newsroom | sort: "date" | last %}
+<section class="section home-cta-section" aria-label="뉴스룸과 연구실 지원">
+  <div class="container home-cta-grid">
+    {% if latest_issue %}
+    <a class="home-cta-card" href="{{ site.baseurl }}/newsroom/">
+      <span class="section-eyebrow">Newsroom</span>
+      <strong class="home-cta-title">{{ latest_issue.title }}</strong>
+      <span class="home-cta-text">{{ latest_issue.summary }}</span>
+      <span class="home-cta-link">뉴스룸 가기 {% include icon.html name="arrow-right" size="small" %}</span>
+    </a>
+    {% endif %}
+    <a class="home-cta-card home-cta-card--primary" href="{{ site.baseurl }}/contact/">
+      <span class="section-eyebrow">Join us</span>
+      <strong class="home-cta-title">{{ site.data.about.cta.title | default: "Join MaRCH Lab" }}</strong>
+      <span class="home-cta-text">{{ site.data.about.cta.text }}</span>
+      <span class="home-cta-link">연락하기 {% include icon.html name="arrow-right" size="small" %}</span>
+    </a>
+  </div>
+</section>
