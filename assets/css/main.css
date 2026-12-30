@@ -3575,3 +3575,18 @@ h3 { font-size: var(--type-tile-heading-size); line-height: var(--type-tile-head
   .exec-timeline-body { border-left: 0; padding-left: 0; }
   .exec-facts-value { font-size: 32px; }
 }
+
+/* Professor hero: smaller photo (2026-12-30) */
+.exec-hero { padding: calc(var(--header-height) + 64px) 0 72px; }
+.exec-hero-inner { grid-template-columns: 280px minmax(0, 1fr); gap: 72px; align-items: center; }
+.exec-hero-photo { align-self: center; }
+.exec-hero-photo img { max-width: 280px; aspect-ratio: 4 / 5; border-radius: 14px; }
+.exec-hero-text { padding-bottom: 0; }
+.exec-hero-name { font-size: clamp(44px, 5vw, 64px); }
+.exec-hero-headline { margin-bottom: 32px; }
+@media (max-width: 900px) {
+  .exec-hero { padding-bottom: 48px; }
+  .exec-hero-inner { grid-template-columns: 1fr; gap: 28px; }
+  .exec-hero-photo { order: -1; }
+  .exec-hero-photo img { max-width: 200px; }
+}
