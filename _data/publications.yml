@@ -1,6 +1,40 @@
 years:
   - year: 2026
     items:
+      - abstract: This study presents a measurement-based comparison of three
+          interstage matching topologies (an on-chip differential transformer,
+          an off-chip lumped-element matching network, and an on-chip
+          single-ended-to-differential transformer) implemented in a two-stage
+          differential power amplifier based on 2 µm InGaP/GaAs HBT technology
+          for the 5G NR n78 band (3.3-3.8 GHz). The impact of each topology on
+          gain, output power, and power-added efficiency is evaluated under
+          identical main-stage MMIC and loading conditions. Topology I achieves
+          the highest linear gain of 30.3-31.4 dB across the band, Topology II
+          achieves a peak PAE of 39.1 % at 3.55 GHz, and Topology III shows the
+          most stable PAE of 39.8-41 % with a Psat of 35.1-35.3 dBm across the
+          entire band, providing measurement-based design guidelines for
+          selecting interstage matching structures in n78-band PA design.
+        pages: 985-988
+        authors: 정진호 / Jinho Jeong, 박성준 / Sung-Joon Park, 전주영
+        keywords:
+          - 5G NR
+          - n78 Band
+          - InGaP/GaAs HBT
+          - Power Amplifier
+          - Inter-Stage Matching Network
+        title_ko: 3.3～3.8 GHz InGaP/GaAs HBT 2단 차동전력증폭기의 단간 정합 토폴로지별 성능 비교 분석
+        featured: false
+        url: https://doi.org/10.5515/KJKIEES.2026.37.10.985
+        journal: 한국전자파학회논문지 / The Journal of Korean Institute of Electromagnetic Engineering and Science
+        title: Performance Comparison and Analysis of Interstage Matching Topologies
+          for a 3.3～3.8 GHz InGaP/GaAs HBT Two-Stage Differential Power Amplifier
+        issue: "10"
+        volume: "37"
+        type: Journal
+        id: jinho-2026-kjkiees
+        year: 2026
+        category: Power Amplifier
+        doi: 10.5515/KJKIEES.2026.37.10.985
       - abstract: In this paper, an effective miniaturization technique for a
           conventional dual-band Wilkinson power divider is presented. By
           applying an additional size-reduction approach to a previously
