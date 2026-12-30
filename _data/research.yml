@@ -22,7 +22,7 @@ items:
     title: RF/Microwave Circuit Design
     icon: cpu
     id: rf-circuit-design
-    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kesight_ads_2025.png
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kesight_ads_2025.jpg
     description: |
       임피던스 매칭 네트워크, 필터, 커플러, 발룬 및 트랜스포머 등 RF/Microwave 회로를
       설계하고, EM Simulation을 기반으로 회로의 전자기적 특성을 분석합니다. 또한 RF

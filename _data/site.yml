@@ -47,7 +47,7 @@ navigation:
     url: /contact/
     en: Contact
 footer:
-  copyright: © 2020 MaRCH Lab. All rights reserved.
+  copyright: © 2020–2026 MaRCH Lab. All rights reserved.
   powered_by: Powered by Jekyll & Decap CMS
   links:
     - title: 개인정보처리방침

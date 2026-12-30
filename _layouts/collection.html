@@ -75,6 +75,7 @@ layout: default
 
     <div class="publications-by-year">
       {% for year_group in site.data.publications.years %}
+      {% if year_group.items.size > 0 %}
       <section class="pub-year-section" data-year="{{ year_group.year }}">
         <h2 class="pub-year-heading">{{ year_group.year }}</h2>
         <ul class="publications-list" role="list">
@@ -83,6 +84,7 @@ layout: default
           {% endfor %}
         </ul>
       </section>
+      {% endif %}
       {% endfor %}
     </div>
     {% else %}

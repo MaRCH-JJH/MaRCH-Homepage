@@ -176,12 +176,12 @@ collections:
         label: "자료실"
         file: "_data/resources.yml"
         fields:
-          - {name: password, label: "비밀번호", widget: "string", required: true, hint: "여기에는 평문으로 입력하세요 (배포 시 자동으로 안전하게 변환되어 배포된 페이지에는 원문이 노출되지 않습니다). 다만 서버가 없는 사이트라 방문자 안내용이지 실제 보안은 아니며, 숫자 4자리처럼 짧은 비밀번호는 여전히 쉽게 뚫릴 수 있으니 가능하면 길고 복잡한 값을 권장합니다."}
+          - {name: password_sha256, label: "비밀번호 (SHA-256 값)", widget: "string", required: true, hint: "저장소가 공개라서 비밀번호 원문 대신 SHA-256 값을 저장합니다. 비밀번호를 바꾸려면 SHA-256 생성기로 새 비밀번호의 값을 만들어 붙여넣으세요. 서버가 없는 사이트라 방문자 안내용이며, 실제로 자료를 지키려면 Google Drive 공유를 연구실 구성원으로 제한하세요."}
           - {name: items, label: "자료 목록", widget: "list", fields: [
               {name: title, label: "제목", widget: "string", required: true},
               {name: description, label: "설명", widget: "text", required: false},
               {name: date, label: "날짜", widget: "datetime", required: false, date_format: "YYYY-MM-DD", time_format: false},
-              {name: url, label: "Google Drive 링크", widget: "string", required: true, hint: "Google Drive에서 '링크 보기' 권한으로 공유한 URL을 붙여넣으세요."}
+              {name: url, label: "Google Drive 링크", widget: "string", required: true, hint: "링크는 페이지 소스에 그대로 들어갑니다. Google Drive 공유를 연구실 구성원 계정으로 제한한 링크를 붙여넣으세요."}
             ]}
 
   # News (Jekyll posts, one file per entry in _posts/ -- this one genuinely is
@@ -235,7 +235,7 @@ collections:
               {name: current_position, label: "현재 소속 (졸업생 취업처)", widget: "string", required: false, hint: "졸업생 카드에 강조 표시됩니다. 예: peopleworks ARSENAL"},
               {name: company_logo, label: "회사 로고 (선택)", widget: "image", required: false, hint: "등록하면 위 현재 소속 배지에 아이콘 대신 표시됩니다."},
               {name: email, label: "이메일", widget: "string", required: false},
-              {name: phone, label: "전화번호", widget: "string", required: false},
+              {name: phone, label: "전화번호", widget: "string", required: false, hint: "사이트에는 표시되지 않지만 공개 저장소에 저장됩니다. 개인 휴대폰 번호는 넣지 마세요."},
               {name: office, label: "연구실", widget: "string", required: false},
               {name: image, label: "프로필 이미지", widget: "image", required: false},
               {name: bio, label: "소개 (한글)", widget: "text", required: false},

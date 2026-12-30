@@ -10,11 +10,21 @@ markdown: kramdown
 highlighter: rouge
 permalink: pretty
 
+# News posts live under /news/ (without this, the post's category, which can
+# contain spaces and slashes, ends up in the address).
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      permalink: /news/:year/:month/:day/:title/
+
 # Plugins
 plugins:
   - jekyll-feed
   - jekyll-sitemap
   - jekyll-include-cache
+  - jekyll-redirect-from
 
 # Exclude from processing
 exclude:

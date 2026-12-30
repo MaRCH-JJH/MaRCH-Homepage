@@ -2,14 +2,14 @@ years:
   - year: 2026
     items:
       - abstract: In this paper, an effective miniaturization technique for a
-          conventional dual-band Wilkinson power divider ispresented. By
+          conventional dual-band Wilkinson power divider is presented. By
           applying an additional size-reduction approach to a previously
-          reported π-type equivalent dual-bandstructure, the effective circuit
+          reported π-type equivalent dual-band structure, the effective circuit
           core area is significantly reduced while preserving the dual-band
-          operatingcharacteristics. The proposed miniaturized structure is
-          implemented on a cost-effective FR4 substrate instead ofexpensive
+          operating characteristics. The proposed miniaturized structure is
+          implemented on a cost-effective FR4 substrate instead of expensive
           low-loss substrates, and its validity is experimentally verified at
-          0.92 GHz in the Sub-GHz IoT band and2.4 GHz in the ISM band.
+          0.92 GHz in the Sub-GHz IoT band and 2.4 GHz in the ISM band.
         pages: 109-113
         authors: 최은성 / Eun-Seong Choi, 전주영
         keywords:
@@ -31,19 +31,46 @@ years:
         year: 2026
         category: Circuit Design
         doi: 10.7471/ikeee.2026.30.1.109
+      - authors: 조훈희, 문정호, 전주영
+        featured: false
+        title: 집중소자 기반 입·출력 구조를 적용한 2.4-2.6 GHz 도허티 전력 증폭기
+        type: Conference
+        id: hunhee-2026-kiees-summer
+        conference: 2026 한국전자파학회 하계종합학술대회
+        conference_full: 2026 한국전자파학회 하계종합학술대회 (구두 발표)
+        year: 2026
+        category: Power Amplifier
+      - authors: 정진호, 전주영
+        featured: false
+        title: 3.3-3.8GHz GaAs HBT 2단 차동전력증폭기의 단간 정합 토폴로지별 성능 비교 분석
+        type: Conference
+        id: jinho-2026-kiees-summer
+        conference: 2026 한국전자파학회 하계종합학술대회
+        conference_full: 2026 한국전자파학회 하계종합학술대회 (구두 발표)
+        year: 2026
+        category: Power Amplifier
+      - authors: 조훈희, 정진호, 최은성, 전주영
+        featured: false
+        title: Design of a 2.4 GHz Doherty Power Amplifier for IoT and Wi-Fi Applications
+        type: Conference
+        id: hunhee-2026-kiees-summer-poster
+        conference: 2026 한국전자파학회 하계종합학술대회
+        conference_full: 2026 한국전자파학회 하계종합학술대회 (포스터 발표)
+        year: 2026
+        category: Power Amplifier
   - year: 2024
     items: []
   - year: 2023
     items:
       - abstract: >+
           In this paper, a Radio Frequency (RF) transformer (TF) based on LTCC
-          (Low Temperature Co-fired Ceramic) forthe output stage of differential
+          (Low Temperature Co-fired Ceramic) for the output stage of differential
           power amplifiers is presented. Instead of using an usual L-C matching
-          circuit, asmall-sized transformer was implemented on the LTCC board
+          circuit, a small-sized transformer was implemented on the LTCC board
           and the results were verified through simulation. Forreduced size and
           better performance, a TF using more metal layers was implemented and
-          compared with theexisting TF through simulation. As a result of
-          comparison, the proposed TF has an area reduced by 55% and acoupling
+          compared with the existing TF through simulation. As a result of
+          comparison, the proposed TF has an area reduced by 55% and a coupling
           coefficient increased by 25%, and insertion loss improvement of about
           0.4dB at 5GHz was confirmed.
 
@@ -64,16 +91,15 @@ years:
         issue: "1"
         volume: "27"
         type: Journal
-        id: "Jewook "
+        id: jewook
         conference: ""
         year: 2023
         category: Circuit Design
         doi: 10.7471/ikeee.2023.27.1.53
       - authors: 김욱현, 전주영
-        title_ko: 이동통신 단말기용 전력증폭기의 효율 개선을 위한 온도보상  바이어스 회로 설계
         featured: false
         location: 원주
-        title: 이동통신 단말기용 전력증폭기의 효율 개선을 위한 온도보상  바이어스 회로 설계
+        title: 이동통신 단말기용 전력증폭기의 효율 개선을 위한 온도보상 바이어스 회로 설계
         type: Conference
         id: ukhyun
         conference: 2023 반도체국제포럼
@@ -101,19 +127,19 @@ years:
   - year: 2022
     items:
       - abstract: In this paper, a two-stage single-ended power amplifier (PA) with
-          broadband gain characteristics was presentedby utilizing a radio
+          broadband gain characteristics was presented by utilizing a radio
           frequency (RF) transformer (TF), which is essential for a differential
-          amplifier. The bandwidthof a PA can be improved by designing TF to
+          amplifier. The bandwidth of a PA can be improved by designing TF to
           have broadband characteristics and then applying it to the
-          inter-stagematching network (IMN) of a PA. For broadband gain
-          characteristics while maintaining the performance and areaof the
-          existing PA, an IMN was implemented on an monolithic microwave
-          integrated circuit (MMIC) and amulti-layer printed circuit board
+          inter-stage matching network (IMN) of a PA. For broadband gain
+          characteristics while maintaining the performance and area of the
+          existing PA, an IMN was implemented on a monolithic microwave
+          integrated circuit (MMIC) and a multi-layer printed circuit board
           (PCB), and the simulation results were compared. As a result of
-          simulating the PAmodule designed using InGaP/GaAs HBT model, it has
-          been confirmed that the PA employing the proposed designmethod has an
+          simulating the PA module designed using InGaP/GaAs HBT model, it has
+          been confirmed that the PA employing the proposed design method has an
           improved fractional bandwidth of 19.8% at a center frequency of
-          3.3GHz, while the conventionalPA showed that of 11.2%.
+          3.3GHz, while the conventional PA showed that of 11.2%.
         pages: 456-461
         authors: 김욱현 / Ukhyun Kim, 우제욱 / Jewook Woo, 전주영
         keywords:

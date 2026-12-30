@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - "/연구실 소개/2026/08/23/nature-paper/"
 layout: post
 lang: ko_KR
 title: MaRCH Lab 연구 분야 소개
@@ -8,7 +10,7 @@ order: ""
 category: 연구실 소개
 excerpt: MaRCH Lab이 연구하는 RF/Microwave Circuit Design, RF Power Amplifier, RF
   Measurement & Characterization 3대 분야를 소개합니다.
-image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kakaotalk_20260823_175907650.png
+image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kakaotalk_20260823_175907650.jpg
 ---
 MaRCH Lab은 RF/Microwave 분야에서 아래 3가지 방향으로 연구를 진행하고 있습니다.
 
@@ -16,7 +18,7 @@ MaRCH Lab은 RF/Microwave 분야에서 아래 3가지 방향으로 연구를 진
 
 ### RF/Microwave Circuit Design
 
-![](https://march-jjh.github.io/MaRCH-Homepage/assets/images/kesight_ads_2025.png)
+![](https://march-jjh.github.io/MaRCH-Homepage/assets/images/kesight_ads_2025.jpg)
 
 ![](https://march-jjh.github.io/MaRCH-Homepage/assets/images/mmic-rfic-image-long.png)
 

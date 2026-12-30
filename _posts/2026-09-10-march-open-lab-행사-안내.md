@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - "/공지사항/2026/09/11/march-open-lab-행사-안내/"
 layout: post
 lang: ko_KR
 title: Open Lab. 행사 안내
@@ -6,10 +8,7 @@ date: 2026-09-11
 pinned: false
 order: 1
 category: 공지사항
-excerpt: |-
-  전자반도체공학부 Open Lab 행사, MaRCH Lab.이 재학생들과 함께했습니다.
-  MaRCH Lab., 전자반도체공학부 Open Lab에서 연구실을 소개했습니다.
-  전자반도체공학부 재학생 대상 Open Lab 행사 개최 소식을 전합니다.
+excerpt: 전자반도체공학부 Open Lab 행사에서 MaRCH Lab의 연구 분야와 연구실 생활을 재학생들에게 소개했습니다.
 image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/260911_open_lab1.jpg
 gallery_columns: "3"
 gallery:

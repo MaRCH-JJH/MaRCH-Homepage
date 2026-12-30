@@ -594,7 +594,10 @@ h3 { font-size: var(--type-tile-heading-size); line-height: var(--type-tile-head
 .hero-subtitle {
   font-size: var(--type-body-size);
   line-height: var(--type-body-line-height);
-  color: var(--color-muted);
+  /* Sits on the hero photo: muted grey was hard to read there on phones. */
+  color: var(--color-foreground);
+  font-weight: 500;
+  text-shadow: 0 0 12px var(--color-canvas), 0 0 4px var(--color-canvas);
   max-width: 600px;
   margin: 0 auto var(--space-content);
 }

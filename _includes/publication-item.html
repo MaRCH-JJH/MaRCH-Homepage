@@ -30,7 +30,7 @@
       {% if include.pub.location %}
       <span class="publication-location">{{ include.pub.location }}</span>
       {% endif %}
-      {% if include.pub.date %}
+      {% if include.pub.date and include.pub.date != "" %}
       <time class="publication-date" datetime="{{ include.pub.date }}">{{ include.pub.date | date: "%Y.%m.%d" }}</time>
       {% endif %}
       {% endif %}

@@ -52,7 +52,12 @@ lang: "ko_KR"
 </div>
 
 <script>
-  // Only a SHA-256 hash of the password ships in page source -- see
-  // _plugins/sha256_filter.rb and initResourcesGate() in main.js.
+  // Only a SHA-256 hash of the password is stored and shipped. The repo is
+  // public, so _data/resources.yml keeps password_sha256 (not the password).
+  // The plain "password" key is still accepted as a fallback for old data.
+  {% if site.data.resources.password_sha256 %}
+  window.__RESOURCES_PASSWORD_HASH__ = {{ site.data.resources.password_sha256 | downcase | jsonify }};
+  {% else %}
   window.__RESOURCES_PASSWORD_HASH__ = {{ site.data.resources.password | sha256 | jsonify }};
+  {% endif %}
 </script>

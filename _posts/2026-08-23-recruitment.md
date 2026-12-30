@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - "/모집 공고/2026/08/23/award/"
 layout: post
 lang: ko_KR
 title: 신규 연구원 및 학부연구생 모집 안내
@@ -7,7 +9,7 @@ pinned: false
 order: ""
 category: 모집 공고
 excerpt: MaRCH Lab에서 RF/Microwave 및 RF Power Amplifier 연구에 관심 있는 대학원생·학부연구생을 모집합니다.
-image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/gemini_generated_image_o9rtkyo9rtkyo9rt.png
+image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/gemini_generated_image_o9rtkyo9rtkyo9rt.jpg
 ---
 MaRCH Lab에서는 RF/Microwave 회로 설계, RF Power Amplifier, RF 계측 분야에 관심 있는 대학원생 및 학부연구생을 모집하고 있습니다.
 
