@@ -3,27 +3,28 @@ layout: default
 ---
 {% include hero.html %}
 
-<section class="section highlights-section" aria-labelledby="highlights-heading">
+<section class="section home-research" aria-labelledby="research-heading">
   <div class="container">
-    <header class="section-header section-header--left">
-      <p class="section-eyebrow">Research</p>
-      <h2 id="highlights-heading" class="section-title">주요 연구 분야</h2>
-      <p class="section-subtitle">{{ site.data.site.description }}</p>
+    <header class="home-head">
+      <h2 id="research-heading" class="home-head-title">연구 분야</h2>
+      <p class="home-head-text">{{ site.data.site.description }}</p>
     </header>
 
-    <div class="highlights-grid">
-      {% for highlight in site.data.site.highlights %}
-      <article class="highlight-card">
-        <div class="highlight-icon" aria-hidden="true">
-          {% include icon.html name=highlight.icon size="large" %}
-        </div>
-        <h3 class="highlight-title">{{ highlight.title }}</h3>
-        <p class="highlight-description">{{ highlight.description }}</p>
-        <a href="{{ site.baseurl }}{{ highlight.url }}" class="highlight-link" aria-label="{{ highlight.title }} 자세히 보기">
-          자세히 보기
-          {% include icon.html name="arrow-right" size="small" %}
-        </a>
-      </article>
+    <div class="home-research-grid">
+      {% assign research_items = site.data.research.items | sort: "order" %}
+      {% for item in research_items %}
+      <a class="home-research-item" href="{{ site.baseurl }}/research/#{{ item.id }}">
+        {% if item.image %}
+        <img src="{% include image-url.html path=item.image %}" alt="" class="home-research-image" loading="lazy" width="640" height="400">
+        {% endif %}
+        <h3 class="home-research-title">{{ item.title }}</h3>
+        <p class="home-research-text">{{ item.subtitle }}</p>
+        {% if item.keywords.size > 0 %}
+        <ul class="home-tags" aria-label="키워드">
+          {% for k in item.keywords limit: 3 %}<li>{{ k }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+      </a>
       {% endfor %}
     </div>
   </div>
@@ -31,12 +32,9 @@ layout: default
 
 <section class="section home-pubs-section" aria-labelledby="pubs-heading">
   <div class="container">
-    <header class="section-header section-header--split">
-      <div>
-        <p class="section-eyebrow">Publications</p>
-        <h2 id="pubs-heading" class="section-title">최근 논문</h2>
-      </div>
-      <a href="{{ site.baseurl }}/publications/" class="section-view-all">전체 보기 {% include icon.html name="arrow-right" size="small" %}</a>
+    <header class="home-head home-head--split">
+      <h2 id="pubs-heading" class="home-head-title">최근 논문</h2>
+      <a href="{{ site.baseurl }}/publications/" class="home-more">전체 논문 {% include icon.html name="arrow-right" size="small" %}</a>
     </header>
 
     <ol class="home-pubs">
@@ -48,11 +46,11 @@ layout: default
           <li class="home-pub">
             <span class="home-pub-year">{{ y.year }}</span>
             <div class="home-pub-body">
-              <span class="home-pub-type">{{ p.type }}</span>
               <h3 class="home-pub-title">
                 {%- if p.url and p.url != "" -%}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{%- else -%}{{ p.title }}{%- endif -%}
               </h3>
-              <p class="home-pub-meta">{{ p.authors }} · {{ p.journal | default: p.conference_full | default: p.conference }}{% if p.volume and p.volume != "" %}, {{ p.volume }}({{ p.issue }}){% endif %}{% if p.pages and p.pages != "" %}, {{ p.pages }}{% endif %}</p>
+              <p class="home-pub-meta">{{ p.authors }}</p>
+              <p class="home-pub-venue"><span class="home-pub-type">{{ p.type }}</span> {{ p.journal | default: p.conference_full | default: p.conference }}{% if p.volume and p.volume != "" %}, {{ p.volume }}({{ p.issue }}){% endif %}{% if p.pages and p.pages != "" %}, pp. {{ p.pages }}{% endif %}</p>
             </div>
           </li>
           {%- endif -%}
@@ -62,14 +60,11 @@ layout: default
   </div>
 </section>
 
-<section class="section news-section" aria-labelledby="news-heading">
+<section class="section home-news" aria-labelledby="news-heading">
   <div class="container">
-    <header class="section-header section-header--split">
-      <div>
-        <p class="section-eyebrow">News</p>
-        <h2 id="news-heading" class="section-title">최신 소식</h2>
-      </div>
-      <a href="{{ site.baseurl }}/news/" class="section-view-all">전체 보기 {% include icon.html name="arrow-right" size="small" %}</a>
+    <header class="home-head home-head--split">
+      <h2 id="news-heading" class="home-head-title">최신 소식</h2>
+      <a href="{{ site.baseurl }}/news/" class="home-more">모든 소식 {% include icon.html name="arrow-right" size="small" %}</a>
     </header>
 
     <div class="news-grid">
@@ -80,17 +75,26 @@ layout: default
       {% include news-card.html post=post %}
       {% endfor %}
     </div>
+
+    {% assign latest_issue = site.newsroom | sort: "date" | last %}
+    {% if latest_issue %}
+    <a class="home-newsroom" href="{{ site.baseurl }}/newsroom/">
+      <img src="{% include image-url.html path=latest_issue.thumbnail %}" alt="" class="home-newsroom-thumb" loading="lazy" width="320" height="180">
+      <span class="home-newsroom-body">
+        <strong class="home-newsroom-title">{{ latest_issue.title }} · 주간 RF 전력증폭기 브리핑</strong>
+        <span class="home-newsroom-text">{{ latest_issue.summary }}</span>
+      </span>
+      <span class="home-newsroom-go">뉴스룸 {% include icon.html name="arrow-right" size="small" %}</span>
+    </a>
+    {% endif %}
   </div>
 </section>
 
 <section class="section home-people-section" aria-labelledby="people-heading">
   <div class="container">
-    <header class="section-header section-header--split">
-      <div>
-        <p class="section-eyebrow">People</p>
-        <h2 id="people-heading" class="section-title">구성원</h2>
-      </div>
-      <a href="{{ site.baseurl }}/members/" class="section-view-all">멤버 보기 {% include icon.html name="arrow-right" size="small" %}</a>
+    <header class="home-head home-head--split">
+      <h2 id="people-heading" class="home-head-title">구성원</h2>
+      <a href="{{ site.baseurl }}/members/" class="home-more">멤버 소개 {% include icon.html name="arrow-right" size="small" %}</a>
     </header>
 
     <ul class="home-people">
@@ -99,7 +103,7 @@ layout: default
       <li class="home-person">
         <a href="{{ site.baseurl }}/members/">
           {% if m.image.size > 0 %}
-          <img src="{% include image-url.html path=m.image %}" alt="" class="home-person-photo" loading="lazy" width="120" height="120">
+          <img src="{% include image-url.html path=m.image %}" alt="" class="home-person-photo" loading="lazy" width="240" height="300">
           {% else %}
           <span class="home-person-photo home-person-photo--empty" aria-hidden="true">{% include icon.html name="user" size="large" %}</span>
           {% endif %}
@@ -112,22 +116,17 @@ layout: default
   </div>
 </section>
 
-{% assign latest_issue = site.newsroom | sort: "date" | last %}
-<section class="section home-cta-section" aria-label="뉴스룸과 연구실 지원">
-  <div class="container home-cta-grid">
-    {% if latest_issue %}
-    <a class="home-cta-card" href="{{ site.baseurl }}/newsroom/">
-      <span class="section-eyebrow">Newsroom</span>
-      <strong class="home-cta-title">{{ latest_issue.title }}</strong>
-      <span class="home-cta-text">{{ latest_issue.summary }}</span>
-      <span class="home-cta-link">뉴스룸 가기 {% include icon.html name="arrow-right" size="small" %}</span>
-    </a>
-    {% endif %}
-    <a class="home-cta-card home-cta-card--primary" href="{{ site.baseurl }}/contact/">
-      <span class="section-eyebrow">Join us</span>
-      <strong class="home-cta-title">{{ site.data.about.cta.title | default: "Join MaRCH Lab" }}</strong>
-      <span class="home-cta-text">{{ site.data.about.cta.text }}</span>
-      <span class="home-cta-link">연락하기 {% include icon.html name="arrow-right" size="small" %}</span>
-    </a>
+<section class="home-join" aria-labelledby="join-heading">
+  <div class="container home-join-inner">
+    <div>
+      <h2 id="join-heading" class="home-join-title">함께 연구할 학생을 찾습니다</h2>
+      <p class="home-join-text">{{ site.data.about.cta.text }}</p>
+    </div>
+    <div class="home-join-actions">
+      {% if site.data.site.apply_form_url %}
+      <a href="{{ site.data.site.apply_form_url }}" class="btn btn-primary btn-large" target="_blank" rel="noopener">지원서 작성하기 {% include icon.html name="arrow-right" size="small" %}</a>
+      {% endif %}
+      <a href="{{ site.baseurl }}/contact/" class="btn btn-outline btn-large">연락처 보기</a>
+    </div>
   </div>
 </section>
