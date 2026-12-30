@@ -4,103 +4,130 @@ title: "지도교수"
 description: "MaRCH Lab 지도교수 전주영 교수 소개 - RF 회로 및 시스템, 전력증폭기 연구."
 lang: "ko_KR"
 ---
+{% assign prof = site.data.professor %}
 
-<section class="section professor-hero-section">
+<section class="exec-hero" aria-labelledby="prof-name">
+  <div class="container exec-hero-inner">
+    <div class="exec-hero-photo">
+      <img src="{% include image-url.html path=prof.photo %}" alt="{{ prof.name }} 교수" width="800" height="1067">
+    </div>
+    <div class="exec-hero-text">
+      <p class="exec-hero-role">지도교수 · {{ prof.role }}</p>
+      <h1 id="prof-name" class="exec-hero-name">{{ prof.name }}</h1>
+      <p class="exec-hero-affiliation">{{ prof.affiliation }}</p>
+      {% if prof.headline and prof.headline != "" %}
+      <p class="exec-hero-headline">{{ prof.headline }}</p>
+      {% endif %}
+      <dl class="exec-hero-contact">
+        <div><dt>이메일</dt><dd><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></dd></div>
+        <div><dt>연구실</dt><dd>{{ prof.office }}</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+{% if prof.highlights.size > 0 %}
+<section class="exec-facts" aria-label="핵심 이력">
   <div class="container">
-    <div class="professor-hero-inner">
-      <div class="about-intro">
-        <div class="member-image-wrapper professor-photo">
-          <img src="{% include image-url.html path=site.data.professor.photo %}" alt="{{ site.data.professor.name }} 교수" class="member-image" loading="lazy" width="300" height="400">
-        </div>
-        <div class="about-intro-text">
-          <h1 class="professor-name">{{ site.data.professor.name }}</h1>
-          <p class="professor-role">{{ site.data.professor.role }}</p>
-          <p class="professor-affiliation">{{ site.data.professor.affiliation }}</p>
+    <ul class="exec-facts-list">
+      {% for h in prof.highlights %}
+      <li><span class="exec-facts-value">{{ h.value }}</span><span class="exec-facts-label">{{ h.label }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
 
-          <h2 class="professor-interests-label">연구 관심분야</h2>
-          <ul class="professor-interests-list" aria-label="연구 관심분야">
-            {% for interest in site.data.professor.interests %}
-            <li class="professor-interest-item">
-              <span class="professor-interest-en">{{ interest.en }}</span>
-              <span class="professor-interest-ko">{{ interest.ko }}</span>
-            </li>
-            {% endfor %}
+{% if prof.message and prof.message != "" %}
+<section class="exec-section" aria-labelledby="message-heading">
+  <div class="container exec-grid">
+    <h2 id="message-heading" class="exec-section-title">인사말</h2>
+    <div class="exec-message">
+      {{ prof.message | newline_to_br }}
+      <p class="exec-message-sign">{{ prof.name }} 드림</p>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="exec-section" aria-labelledby="interest-heading">
+  <div class="container exec-grid">
+    <h2 id="interest-heading" class="exec-section-title">연구 관심분야</h2>
+    <ul class="exec-interests">
+      {% for interest in prof.interests %}
+      <li>
+        <span class="exec-interest-en">{{ interest.en }}</span>
+        <span class="exec-interest-ko">{{ interest.ko }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="exec-section" id="career" aria-labelledby="career-heading">
+  <div class="container exec-grid">
+    <h2 id="career-heading" class="exec-section-title">경력</h2>
+    <ol class="exec-timeline">
+      {% for entry in prof.career %}
+      {% assign parts = entry.text | split: " : " %}
+      <li class="exec-timeline-item">
+        {% if parts.size > 1 %}
+        <span class="exec-timeline-when">{{ parts[0] }}</span>
+        <div class="exec-timeline-body">
+          <p class="exec-timeline-what">{{ parts[1] }}</p>
+        {% else %}
+        <span class="exec-timeline-when">학회 활동</span>
+        <div class="exec-timeline-body">
+          <p class="exec-timeline-what">{{ entry.text }}</p>
+        {% endif %}
+          {% if entry.sub_items.size > 0 %}
+          <ul class="exec-timeline-sub">
+            {% for sub in entry.sub_items %}<li>{{ sub }}</li>{% endfor %}
           </ul>
-
-          <dl class="professor-contact-list">
-            <div><dt>이메일</dt><dd><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></dd></div>
-            <div><dt>연구실</dt><dd>{{ site.data.professor.office }}</dd></div>
-          </dl>
-
-          <nav class="professor-section-links" aria-label="교수 상세 정보 바로가기">
-            <a href="#education">학력</a>
-            <span aria-hidden="true">·</span>
-            <a href="#career">경력</a>
-            <span aria-hidden="true">·</span>
-            <a href="#publications">논문</a>
-            <span aria-hidden="true">·</span>
-            <a href="#patents">특허</a>
-          </nav>
+          {% endif %}
         </div>
-      </div>
-    </div>
+      </li>
+      {% endfor %}
+    </ol>
   </div>
 </section>
 
-<section class="section professor-cv-section">
-  <div class="container">
-    <div class="professor-body">
-
-      <div class="professor-cv-block" id="education">
-        <h2 class="professor-cv-title">학력</h2>
-        <ul class="professor-plain-list">
-          {% for entry in site.data.professor.education %}
-          <li>{{ entry }}</li>
-          {% endfor %}
-        </ul>
-      </div>
-
-      <div class="professor-cv-block" id="career">
-        <h2 class="professor-cv-title">주요 경력</h2>
-        <ul class="professor-plain-list">
-          {% for entry in site.data.professor.career %}
-          <li>{{ entry.text }}
-            {% if entry.sub_items.size > 0 %}
-            <ul>
-              {% for sub in entry.sub_items %}
-              <li>{{ sub }}</li>
-              {% endfor %}
-            </ul>
-            {% endif %}
-          </li>
-          {% endfor %}
-        </ul>
-      </div>
-
-      <div class="professor-cv-block" id="publications">
-        <h2 class="professor-cv-title">주요 논문</h2>
-        <ol class="pub-list">
-          {% for pub in site.data.professor.publications %}
-          <li class="pub-entry">
-            <p class="pub-title">{{ pub.title }}</p>
-            <p class="pub-meta">{{ pub.meta }}</p>
-          </li>
-          {% endfor %}
-        </ol>
-      </div>
-
-      <div class="professor-cv-block" id="patents">
-        <h2 class="professor-cv-title">특허</h2>
-        <ol class="pub-list">
-          {% for patent in site.data.professor.patents %}
-          <li class="pub-entry">
-            <p class="pub-title">{{ patent.title }}</p>
-            <p class="pub-meta">{{ patent.meta }}</p>
-          </li>
-          {% endfor %}
-        </ol>
-      </div>
-
-    </div>
+<section class="exec-section" id="education" aria-labelledby="edu-heading">
+  <div class="container exec-grid">
+    <h2 id="edu-heading" class="exec-section-title">학력</h2>
+    <ol class="exec-timeline">
+      {% for entry in prof.education %}
+      {% assign year = entry | slice: 0, 4 %}
+      {% assign rest = entry | remove_first: year | strip %}
+      <li class="exec-timeline-item">
+        <span class="exec-timeline-when">{{ year }}</span>
+        <div class="exec-timeline-body"><p class="exec-timeline-what">{{ rest }}</p></div>
+      </li>
+      {% endfor %}
+    </ol>
   </div>
 </section>
+
+<section class="exec-section" id="publications" aria-labelledby="pub-heading">
+  <div class="container exec-grid">
+    <h2 id="pub-heading" class="exec-section-title">주요 논문</h2>
+    <ol class="exec-refs">
+      {% for pub in prof.publications %}
+      <li><p class="exec-ref-title">{{ pub.title }}</p><p class="exec-ref-meta">{{ pub.meta }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="exec-section" id="patents" aria-labelledby="patent-heading">
+  <div class="container exec-grid">
+    <h2 id="patent-heading" class="exec-section-title">특허</h2>
+    <ol class="exec-refs">
+      {% for patent in prof.patents %}
+      <li><p class="exec-ref-title">{{ patent.title }}</p><p class="exec-ref-meta">{{ patent.meta }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+{% include join-band.html %}

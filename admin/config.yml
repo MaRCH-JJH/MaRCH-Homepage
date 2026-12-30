@@ -142,6 +142,12 @@ collections:
           - {name: role, label: "직책", widget: "string", required: true, hint: "예: Professor"}
           - {name: affiliation, label: "소속", widget: "string", required: false}
           - {name: photo, label: "프로필 사진", widget: "image", required: false}
+          - {name: headline, label: "대표 문장", widget: "string", required: false, hint: "사진 옆 이름 아래에 크게 보이는 한 문장"}
+          - {name: message, label: "인사말 (선택)", widget: "text", required: false, hint: "비워 두면 인사말 영역이 보이지 않습니다."}
+          - {name: highlights, label: "핵심 이력 숫자", widget: "list", required: false, fields: [
+              {name: value, label: "숫자", widget: "string", required: true, hint: "예: 11년"},
+              {name: label, label: "설명", widget: "string", required: true}
+            ]}
           - {name: interests, label: "연구 관심분야", widget: "list", fields: [
               {name: en, label: "영문", widget: "string", required: true},
               {name: ko, label: "한글", widget: "string", required: false}

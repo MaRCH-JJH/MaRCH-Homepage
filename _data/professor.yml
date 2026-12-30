@@ -2,6 +2,15 @@ name: 전주영
 eyebrow: Faculty
 role: Professor
 affiliation: 전자·반도체공학부 · Kangwon National University
+headline: 이동통신 전력증폭기 IC를 11년간 설계한 산업 현장의 경험으로 RF 연구를 이끕니다.
+message: ""
+highlights:
+  - value: 11년
+    label: Broadcom(구 Avago) PA IC 연구개발과 설계팀장
+  - value: 9편
+    label: IEEE T-MTT, MWCL 등 주요 학술지 논문
+  - value: 6건
+    label: 전력증폭기 관련 미국·국내 특허 (출원 포함)
 photo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/jooyoung-jeon.jpg
 interests:
   - en: RF Circuits & Systems
