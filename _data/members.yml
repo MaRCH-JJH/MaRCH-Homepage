@@ -46,11 +46,11 @@ items:
       GaAs HBT 기반 고출력·고효율 전력증폭기, MMIC 및 RF 모듈 설계를 주요 연구 분야로 하며,
       다양한 RF 시스템에 적용 가능한 고효율 전력증폭기 기술 개발에 관심을 가지고 있습니다.
     name: 정진호
-    degree: B.S.
+    degree: M.S.
     order: 2
     major_en: Electrical Engineering
-    role_en: M.S. Candidate
-    role: 석사과정
+    role_en: Ph.D. Candidate
+    role: 박사과정
     major: 전자공학
     id: jinho
     image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kakaotalk_20260823_121646380_03.jpg
@@ -58,7 +58,7 @@ items:
     office: MaRCH Lab
     email: wlsgh8403@kangwon.ac.kr
     name_en: Jinho Jeong
-    category: master
+    category: phd
   - bio_en: I am researching RF power amplifiers, focusing on Doherty power
       amplifiers and dual-band RF circuits.
     research_interests_en:
@@ -71,18 +71,20 @@ items:
       - Dual-band
     bio: Doherty 전력증폭기와 이중대역(Dual-band) RF 회로를 중심으로 RF 전력증폭기를 연구하고 있습니다.
     name: 조훈희
-    degree: B.S.
-    order: 3
+    degree: M.S.
+    order: 7
     major_en: Electrical Engineering
-    role_en: M.S. Candidate
-    role: 석사과정
+    role_en: Alumni
+    role: 졸업생
     major: 전자공학
     id: hunhee
     image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kakaotalk_20260823_164624530.jpg
     office: MaRCH
     email: whgnsgml00@gwnu.ac.kr
     name_en: Hunhee Cho
-    category: master
+    current_position: NRlab
+    company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/nrlab-logo.png
+    category: alumni
   - bio_en: I am focusing my research on power amplifiers. Based on this
       single-circuit design expertise, I have a great interest in understanding
       and optimizing radar systems. Ultimately, I aim to expand my research
@@ -112,7 +114,7 @@ items:
     name_en: GyeongMin Lee
     category: master
   - bio_en: >
-      I am Byeongjun Kwon, an undergraduate researcher in the Electronic &
+      I am Byeongjun Kwon, an M.S. student in the Electronic &
       Semiconductor Engineering Department at Kangwon National University. At
       the MaRCH Lab, I work on the design, simulation, fabrication, and
       measurement of RF/microwave circuits. My main interests lie in RF IC
@@ -127,21 +129,22 @@ items:
       - RF Power Amplifier
       - Passive Components
       - MMIC Design
-    bio: 강원대학교 전자반도체공학부 학부연구생 권병준입니다. MaRCH Lab에서 RF/마이크로파 회로의 설계·시뮬레이션·제작·측정을 수행하고
+    bio: 강원대학교 전자반도체공학부 석사과정 권병준입니다. MaRCH Lab에서 RF/마이크로파 회로의 설계·시뮬레이션·제작·측정을 수행하고
       있습니다. 특히 전력 증폭기(PA)와 저잡음 증폭기(LNA) 등 RF IC 설계에 관심을 두고 있으며, 이론과 실제 측정을 연결하는
       과정에 흥미를 느낍니다. 앞으로 고주파 회로 설계 분야에서 전문성을 쌓아가는 것을 목표로 하고 있습니다.
     name: 권병준
+    degree: B.S.
     order: 5
     major_en: Department of Electronic and Semiconductor Engineering
-    role_en: Undergraduate Researcher
-    role: 학부연구생
+    role_en: M.S. Candidate
+    role: 석사과정
     major: 전자반도체공학부
     id: byeongjun
     image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kakaotalk_20260823_171844691.jpg
     office: MaRCH Lab
     email: kbj5521@kangwon.ac.kr
     name_en: Byeongjun Kwon
-    category: undergrad
+    category: master
   - bio_en: I am an undergraduate student majoring in Electronics and Semiconductor
       Engineering, with an interest in RF and microwave engineering. Currently,
       I am studying RF circuits and transmission lines in an RF research
@@ -177,7 +180,7 @@ items:
   - name: 최은성
     degree: M.S.
     company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/default.png
-    order: 7
+    order: 8
     major_en: Electrical Engineering
     current_position: MMII Laboratory
     role_en: Alumni
@@ -190,7 +193,7 @@ items:
   - name: 김현중
     degree: B.S.
     company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/1719294513_1.png
-    order: 8
+    order: 9
     major_en: Electrical Engineering
     current_position: peopleworks ARSENAL
     role_en: Alumni
