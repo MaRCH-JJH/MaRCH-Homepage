@@ -3590,3 +3590,15 @@ h3 { font-size: var(--type-tile-heading-size); line-height: var(--type-tile-head
   .exec-hero-photo { order: -1; }
   .exec-hero-photo img { max-width: 200px; }
 }
+
+/* Professor hero: light version (2026-12-30) */
+.exec-hero { background: #f3f6fa; color: var(--color-foreground); border-bottom: 1px solid rgba(0, 0, 0, 0.06); }
+.exec-hero-role { color: var(--color-primary); }
+.exec-hero-name { color: var(--color-foreground); }
+.exec-hero-affiliation { color: var(--color-secondary); }
+.exec-hero-headline { color: var(--color-foreground); }
+.exec-hero-contact { border-top-color: rgba(0, 0, 0, 0.1); }
+.exec-hero-contact dt { color: var(--color-muted); }
+.exec-hero-contact dd, .exec-hero-contact a { color: var(--color-foreground); }
+.exec-hero-contact a { text-decoration-color: rgba(0, 0, 0, 0.25); }
+.exec-hero-photo img { box-shadow: 0 12px 32px rgba(15, 30, 60, 0.12); }

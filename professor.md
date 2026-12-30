@@ -26,18 +26,6 @@ lang: "ko_KR"
   </div>
 </section>
 
-{% if prof.highlights.size > 0 %}
-<section class="exec-facts" aria-label="핵심 이력">
-  <div class="container">
-    <ul class="exec-facts-list">
-      {% for h in prof.highlights %}
-      <li><span class="exec-facts-value">{{ h.value }}</span><span class="exec-facts-label">{{ h.label }}</span></li>
-      {% endfor %}
-    </ul>
-  </div>
-</section>
-{% endif %}
-
 {% if prof.message and prof.message != "" %}
 <section class="exec-section" aria-labelledby="message-heading">
   <div class="container exec-grid">
