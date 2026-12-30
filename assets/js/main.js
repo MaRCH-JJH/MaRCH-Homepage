@@ -406,7 +406,9 @@
   }
 
   function initAnimations() {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Scroll-in fades made sections look empty until each one was scrolled
+    // to (and in full-page captures), so content now shows right away.
+    return;
 
     const animatedElements = document.querySelectorAll(
       '.highlight-card, .research-card, .award-item, .publication-item, .member-card, .news-card, .stat-item, .workflow-step, .resource-item'
