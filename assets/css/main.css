@@ -3506,3 +3506,5 @@ h3 { font-size: var(--type-tile-heading-size); line-height: var(--type-tile-head
 @media (max-width: 640px) {
   .inner-section--rule .container > :first-child { padding-top: 40px; }
 }
+.member-position-logo { height: 36px; max-width: 190px; object-fit: contain; object-position: left center; }
+.member-position-role { margin: 0 0 4px; font-size: 13px; line-height: 1.45; color: var(--color-secondary); }

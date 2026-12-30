@@ -21,6 +21,9 @@
       <span>{{ include.member.current_position }}</span>
       {% endif %}
     </p>
+    {% if include.member.current_role.size > 0 %}
+    <p class="member-position-role">{{ include.member.current_role }}</p>
+    {% endif %}
     {% endif %}
     <p class="member-major">{{ include.member.major }}</p>
 

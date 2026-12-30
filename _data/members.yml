@@ -179,15 +179,16 @@ items:
     category: undergrad
   - name: 최은성
     degree: M.S.
-    company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/mmii-logo.png
+    company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/mmii-logo-wide.png
     order: 8
     major_en: Electrical Engineering
     current_position: MMII Laboratory
+    current_role: 기술혁신팀 인턴
     role_en: Alumni
     role: 졸업생
     major: 전자공학
     id: eunsung
-    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/스크린샷-2026-08-24-164505.png
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/eunsung-choi.jpg
     name_en: Eunsung Choi
     category: alumni
   - name: 김현중
@@ -203,4 +204,29 @@ items:
     image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/kakaotalk_20260823_230250623.jpg
     office: MaRCH Lab
     name_en: Hyeonjung Kim
+    category: alumni
+  - name: 박상현
+    order: 10
+    major_en: Electrical Engineering
+    current_position: TSE
+    current_role: PCB Design
+    role_en: Alumni
+    role: 졸업생
+    major: 전자공학
+    id: sanghyun
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/sanghyun-park.jpg
+    name_en: Sanghyun Park
+    category: alumni
+  - name: 우제욱
+    company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/keti-logo.png
+    order: 11
+    major_en: Electrical Engineering
+    current_position: 한국전자기술연구원
+    current_role: 집적회로반도체연구센터 연구원
+    role_en: Alumni
+    role: 졸업생
+    major: 전자공학
+    id: jewook
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/jewook-woo.jpg
+    name_en: Jewook Woo
     category: alumni
