@@ -2897,3 +2897,10 @@ h3 { font-size: var(--type-tile-heading-size); line-height: var(--type-tile-head
     gap: 40px;
   }
 }
+/* Newsroom: two links (web / PDF) side by side under each issue */
+.newsroom-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 0;
+}

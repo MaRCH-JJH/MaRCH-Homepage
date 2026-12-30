@@ -213,6 +213,27 @@ collections:
           {name: caption, label: "설명 (선택)", widget: "string", required: false}
         ]}
 
+  # Newsroom (weekly Newsfeed issues, one file per issue in _newsroom/).
+  # The issue's web version (index.html), PDF and thumbnail are normally added
+  # by Claude under assets/newsroom/YYYY-MM-DD/.
+  - name: "newsroom"
+    label: "뉴스룸"
+    label_singular: "뉴스룸 호"
+    description: "/newsroom/ 에 나오는 주간 Newsfeed"
+    folder: "_newsroom"
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{day}}-issue-{{fields.issue}}"
+    identifier_field: title
+    fields:
+      - {name: title, label: "제목", widget: "string", required: true, hint: "예: MaRCH Newsfeed 제2호"}
+      - {name: issue, label: "호수", widget: "number", value_type: "int", required: true}
+      - {name: date, label: "발행일", widget: "datetime", required: true, date_format: "YYYY-MM-DD", time_format: false}
+      - {name: summary, label: "요약", widget: "text", required: false}
+      - {name: thumbnail, label: "미리보기 이미지", widget: "image", required: false}
+      - {name: web, label: "웹 버전 경로", widget: "string", required: false, hint: "예: /assets/newsroom/2026-12-29/"}
+      - {name: pdf, label: "PDF", widget: "file", required: false}
+
   # Members (single file: _data/members.yml, edited as one list)
   - name: "members"
     label: "멤버"

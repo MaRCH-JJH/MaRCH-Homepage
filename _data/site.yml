@@ -22,6 +22,9 @@ navigation:
   - title: 최신소식
     url: /news/
     en: News
+  - title: 뉴스룸
+    url: /newsroom/
+    en: Newsroom
   - title: 연구실 소개
     url: /about/
     en: About
