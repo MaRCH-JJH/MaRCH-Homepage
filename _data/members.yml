@@ -247,3 +247,17 @@ items:
     image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/junhyung-lee.jpg
     name_en: Junhyung Lee
     category: alumni
+  - name: 신현창
+    degree: B.S.
+    company_logo: https://march-jjh.github.io/MaRCH-Homepage/assets/images/1719294513_1.png
+    order: 13
+    major_en: Electrical Engineering
+    current_position: 피플웍스
+    current_role: 연구소 2팀 RF모듈개발
+    role_en: Alumni
+    role: 졸업생
+    major: 전자공학
+    id: hyunchang
+    image: https://march-jjh.github.io/MaRCH-Homepage/assets/images/hyunchang-shin.jpg
+    name_en: Hyunchang Shin
+    category: alumni
